@@ -1,0 +1,15 @@
+# Python / environnements virtuels
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# KNIME caches et fichiers de verrouillage
+knime-workspace/.metadata/
+*.knime.lock
+
+# Fichiers système / temporaires
+.DS_Store
+*.tmp
