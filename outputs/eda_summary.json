@@ -1,0 +1,7 @@
+{
+  "n_rows": 2000,
+  "n_cols": 6,
+  "missing_cells": 0,
+  "duplicate_customers": 0,
+  "churn_rate": 0.3665
+}

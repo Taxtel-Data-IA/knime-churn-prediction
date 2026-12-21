@@ -13,3 +13,7 @@ knime-workspace/.metadata/
 # Fichiers système / temporaires
 .DS_Store
 *.tmp
+
+# Exports CSV générés (garder les résumés légers si besoin)
+outputs/*.csv
+!outputs/eda_columns.csv
