@@ -1,0 +1,507 @@
+2026-12-21 14:37:25,466 : INFO  : main :  : NodeLogger :  :  : #########################################################################################
+2026-12-21 14:37:25,467 : INFO  : main :  : NodeLogger :  :  : #                                                                                       #
+2026-12-21 14:37:25,467 : INFO  : main :  : NodeLogger :  :  : # Welcome to KNIME Analytics Platform v5.12.1.v202611121756 (Build November 11, 2026)   #
+2026-12-21 14:37:25,467 : INFO  : main :  : NodeLogger :  :  : # Based on Eclipse, http://www.eclipse.org                                              #
+2026-12-21 14:37:25,467 : INFO  : main :  : NodeLogger :  :  : #                                                                                       #
+2026-12-21 14:37:25,467 : INFO  : main :  : NodeLogger :  :  : #########################################################################################
+2026-12-21 14:37:25,467 : INFO  : main :  : NodeLogger :  :  : #                                                                                       #
+2026-12-21 14:37:25,467 : INFO  : main :  : NodeLogger :  :  : # Copyright by KNIME AG, Zurich, Switzerland and others.                                #
+2026-12-21 14:37:25,467 : INFO  : main :  : NodeLogger :  :  : # Website: http://www.knime.com                                                         #
+2026-12-21 14:37:25,468 : INFO  : main :  : NodeLogger :  :  : # E-mail: contact@knime.com                                                             #
+2026-12-21 14:37:25,468 : INFO  : main :  : NodeLogger :  :  : #                                                                                       #
+2026-12-21 14:37:25,468 : INFO  : main :  : NodeLogger :  :  : #########################################################################################
+2026-12-21 14:37:25,468 : INFO  : main :  : NodeLogger :  :  : # For more details see the KNIME log file:                                              #
+2026-12-21 14:37:25,468 : INFO  : main :  : NodeLogger :  :  : # /mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/knime.log
+2026-12-21 14:37:25,468 : INFO  : main :  : NodeLogger :  :  : #---------------------------------------------------------------------------------------#
+2026-12-21 14:37:25,489 : INFO  : main :  : NodeLogger :  :  : # logging date=lun. déc. 21 14:37:25 EAT 2026
+2026-12-21 14:37:25,489 : INFO  : main :  : NodeLogger :  :  : # java.version=21.0.9
+2026-12-21 14:37:25,489 : INFO  : main :  : NodeLogger :  :  : # java.vm.version=21.0.9+10-LTS
+2026-12-21 14:37:25,489 : INFO  : main :  : NodeLogger :  :  : # java.vendor=Eclipse Adoptium
+2026-12-21 14:37:25,489 : INFO  : main :  : NodeLogger :  :  : # os.name=Linux
+2026-12-21 14:37:25,489 : INFO  : main :  : NodeLogger :  :  : # os.arch=amd64
+2026-12-21 14:37:25,489 : INFO  : main :  : NodeLogger :  :  : # number of CPUs=12
+2026-12-21 14:37:25,489 : INFO  : main :  : NodeLogger :  :  : # assertions=off
+2026-12-21 14:37:25,492 : INFO  : main :  : NodeLogger :  :  : # host=taxtel-HP-EliteBook-1050-G1
+2026-12-21 14:37:25,494 : INFO  : main :  : NodeLogger :  :  : # username=taxtel
+2026-12-21 14:37:25,494 : INFO  : main :  : NodeLogger :  :  : # max mem=16384MB
+2026-12-21 14:37:25,495 : INFO  : main :  : NodeLogger :  :  : # application=org.knime.product.KNIME_APPLICATION
+2026-12-21 14:37:25,500 : INFO  : main :  : NodeLogger :  :  : # KNID=11-58560e3d1ccd95d4-01-ff437f95c290aa93
+2026-12-21 14:37:25,500 : INFO  : main :  : NodeLogger :  :  : #########################################################################################
+2026-12-21 14:37:25,055 : INFO  : main :  : RegisterBouncyCastleProvider :  :  : Added BouncyCastleProvider to Java Security providers
+2026-12-21 14:37:26,279 : INFO  : main :  : EarlyStartupCondaEnvironmentInstallation :  :  : Starting conda environment initialization during early startup
+2026-12-21 14:37:26,297 : INFO  : main :  : EarlyStartupCondaEnvironmentInstallation :  :  : Conda environment initialization completed successfully
+2026-12-21 14:37:28,436 : INFO  : main :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_database_drivers.txt' does not exist.
+2026-12-21 14:37:28,436 : INFO  : main :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_database_urls.txt' does not exist.
+2026-12-21 14:37:29,036 : INFO  : main :  : KNIMECorePlugin :  :  : Setting console view log level to WARN
+2026-12-21 14:37:30,296 : INFO  : Node Repository Initializer :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_string2date-formats.txt' does not exist.
+2026-12-21 14:37:30,327 : INFO  : main :  : BrowserInitializer :  :  : Xulrunner disabled. Please visit https://www.knime.com/faq#q6 for details.
+2026-12-21 14:37:30,354 : INFO  : Node Repository Initializer :  : MovingAggregationNodeFactory :  :  : Modern dialog for Moving Aggregator node can be enabled via system property "org.knime.base.node.preproc.groupby.dialog". Note: This property will be removed in a future version.
+
+2026-12-21 14:37:30,860 : INFO  : main :  : MRUFileMenuItem :  :  : Could not find the workbench.xmi file - this is expected in new workspaces.
+java.io.FileNotFoundException: /mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/.plugins/org.eclipse.e4.workbench/workbench.xmi (Aucun fichier ou dossier de ce nom)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(Unknown Source)
+	at java.base/java.io.FileInputStream.<init>(Unknown Source)
+	at java.base/java.io.FileInputStream.<init>(Unknown Source)
+	at java.base/sun.net.www.protocol.file.FileURLConnection.connect(Unknown Source)
+	at java.base/sun.net.www.protocol.file.FileURLConnection.getInputStream(Unknown Source)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLEntityManager.setupCurrentEntity(Unknown Source)
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLVersionDetector.determineDocVersion(Unknown Source)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(Unknown Source)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(Unknown Source)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(Unknown Source)
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(Unknown Source)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(Unknown Source)
+	at java.xml/javax.xml.parsers.DocumentBuilder.parse(Unknown Source)
+	at org.knime.workbench.editor2.menu.MRUFileMenuItem.assureMapInitialPopulation(MRUFileMenuItem.java:222)
+	at org.knime.workbench.editor2.menu.MRUFileMenuItem.fill(MRUFileMenuItem.java:165)
+	at org.eclipse.ui.internal.menus.DynamicMenuContributionItem.fill(DynamicMenuContributionItem.java:194)
+	at org.eclipse.jface.action.MenuManager.doItemFill(MenuManager.java:728)
+	at org.eclipse.jface.action.MenuManager.update(MenuManager.java:805)
+	at org.eclipse.jface.action.MenuManager.updateAll(MenuManager.java:918)
+	at org.eclipse.jface.action.MenuManager.update(MenuManager.java:825)
+	at org.eclipse.jface.action.MenuManager.updateAll(MenuManager.java:918)
+	at org.eclipse.jface.action.MenuManager.update(MenuManager.java:825)
+	at org.eclipse.jface.action.MenuManager.updateAll(MenuManager.java:918)
+	at org.knime.product.rcp.KNIMEApplicationWorkbenchWindowAdvisor.postWindowOpen(KNIMEApplicationWorkbenchWindowAdvisor.java:178)
+	at org.eclipse.ui.internal.WorkbenchWindow.fireWindowOpened(WorkbenchWindow.java:1771)
+	at org.eclipse.ui.internal.Workbench.createWorkbenchWindow(Workbench.java:1567)
+	at org.eclipse.ui.internal.StandardTrim.createStatusLine(StandardTrim.java:106)
+	at org.eclipse.ui.internal.StandardTrim.createWidget(StandardTrim.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:977)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:139)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalMake(InjectorImpl.java:386)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.make(InjectorImpl.java:326)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.make(ContextInjectionFactory.java:228)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.createFromBundle(ReflectionContributionFactory.java:93)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.doCreate(ReflectionContributionFactory.java:59)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.create(ReflectionContributionFactory.java:37)
+	at org.eclipse.ui.internal.WorkbenchContributionFactory.create(WorkbenchContributionFactory.java:51)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ToolControlRenderer.createWidget(ToolControlRenderer.java:129)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.workbench.renderers.swt.SWTPartRenderer.processContents(SWTPartRenderer.java:72)
+	at org.eclipse.e4.ui.workbench.renderers.swt.TrimBarRenderer.processContents(TrimBarRenderer.java:106)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:672)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$1.run(PartRenderingEngine.java:543)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:527)
+	at org.eclipse.e4.ui.workbench.renderers.swt.WBWRenderer.processContents(WBWRenderer.java:684)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:672)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1079)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:678)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:583)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.knime.product.rcp.KNIMEApplication.start(KNIMEApplication.java:212)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:627)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:575)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1431)
+	at org.eclipse.equinox.launcher.Main.main(Main.java:1403)
+2026-12-21 14:37:31,624 : INFO  : main :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_org.knime.kerberos.name.txt' does not exist.
+2026-12-21 14:37:32,512 : INFO  : Worker-1: Workflow Coach loader :  : GroupByNodeFactory :  :  : Modern dialog for GroupBy node can be enabled via system property "org.knime.base.node.preproc.groupby.dialog". Note: This property will be removed in a future version.
+
+2026-12-21 14:37:32,756 : INFO  : Node Repository Initializer :  : DatabaseDriverLoader :  :  : Could not load 'libJdbcOdbc.so' library which is known to be a problem under Linux when using the 'sun.jdbc.odbc.JdbcOdbcDriver'; that is, the driver is not loaded.
+2026-12-21 14:37:32,916 : INFO  : Worker-1: Workflow Coach loader :  : ColumnAggregatorNodeFactory :  :  : Modern dialog for Column Aggregator node can be enabled via system property "org.knime.base.node.preproc.groupby.dialog". Note: This property will be removed in a future version.
+
+2026-12-21 14:37:33,676 : INFO  : Worker-1: Workflow Coach loader :  : Pivot2NodeFactory :  :  : Modern dialog for Pivot node can be enabled via system property "org.knime.base.node.preproc.groupby.dialog". Note: This property will be removed in a future version.
+
+2026-12-21 14:37:33,855 : INFO  : Node Repository Initializer :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_createFileNameHistoryKey.txt' does not exist.
+2026-12-21 14:37:35,399 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=vertica, name=Vertica, description=Vertica Analytics Platform)
+2026-12-21 14:37:35,451 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=vertica, name=Vertica, description=Vertica Analytics Platform)
+2026-12-21 14:37:35,487 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=vertica, name=Vertica, description=Vertica Analytics Platform)
+2026-12-21 14:37:35,500 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=oracle, name=Oracle, description=null)
+2026-12-21 14:37:35,502 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=oracle, name=Oracle, description=null)
+2026-12-21 14:37:35,503 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=oracle, name=Oracle, description=null)
+2026-12-21 14:37:35,525 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=mssqlserver, name=Microsoft SQL Server, description=null)
+2026-12-21 14:37:35,534 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=mssqlserver, name=Microsoft SQL Server, description=null)
+2026-12-21 14:37:35,538 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=mssqlserver, name=Microsoft SQL Server, description=null)
+2026-12-21 14:37:36,234 : INFO  : Worker-1: Workflow Coach loader :  : ProcessWatchdog :  :  : KNIME Process Watchdog memory limit not configured
+2026-12-21 14:37:36,235 : INFO  : Worker-1: Workflow Coach loader :  : ProcessWatchdog :  :  : External process memory watchdog is disabled, because the memory limit is set to -1
+2026-12-21 14:37:36,410 : INFO  : Worker-1: Workflow Coach loader :  : StringHistory : File Reader (deprecated) : 2:4:4 : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_ASCIIfile.txt' does not exist.
+2026-12-21 14:37:48,582 : WARN  : Worker-0: Downloading statistics for node recommendations. :  : NodeRecommendationUpdater :  :  : Could not update node recommendations statistics.
+java.io.IOException: Downloaded file doesn't contain node recommendation data.
+	at org.knime.workbench.workflowcoach.data.AbstractFileDownloadTripleProvider.checkDownloadedFile(AbstractFileDownloadTripleProvider.java:183)
+	at org.knime.workbench.workflowcoach.data.AbstractFileDownloadTripleProvider.update(AbstractFileDownloadTripleProvider.java:162)
+	at org.knime.workbench.workflowcoach.data.CommunityTripleProvider.update(CommunityTripleProvider.java:111)
+	at org.knime.workbench.workflowcoach.prefs.UpdateJob.run(UpdateJob.java:132)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: java.nio.file.NoSuchFileException: /mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/file_download.temp
+	at java.base/sun.nio.fs.UnixException.translateToIOException(Unknown Source)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(Unknown Source)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(Unknown Source)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(Unknown Source)
+	at java.base/java.nio.file.Files.newByteChannel(Unknown Source)
+	at java.base/java.nio.file.Files.newByteChannel(Unknown Source)
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(Unknown Source)
+	at java.base/java.nio.file.Files.newInputStream(Unknown Source)
+	at org.knime.workbench.workflowcoach.data.AbstractFileDownloadTripleProvider.checkDownloadedFile(AbstractFileDownloadTripleProvider.java:180)
+	... 4 more
+2026-12-21 14:37:48,584 : INFO  : Worker-1: Workflow Coach loader :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.core.ui.workflowcoach.data.PrefsTripleProvider>
+2026-12-21 14:37:48,584 : INFO  : Worker-1: Workflow Coach loader :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.workbench.workflowcoach.data.CommunityTripleProvider>
+2026-12-21 14:37:48,584 : INFO  : Worker-1: Workflow Coach loader :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.workbench.workflowcoach.local.data.WorkspaceTripleProvider>
+2026-12-21 14:37:55,032 : INFO  : Worker-0: Downloading statistics for node recommendations. :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.core.ui.workflowcoach.data.PrefsTripleProvider>
+2026-12-21 14:37:55,032 : INFO  : Worker-0: Downloading statistics for node recommendations. :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.workbench.workflowcoach.data.CommunityTripleProvider>
+2026-12-21 14:37:55,226 : INFO  : Worker-0: Downloading statistics for node recommendations. :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.workbench.workflowcoach.local.data.WorkspaceTripleProvider>
+2026-12-21 14:37:55,226 : INFO  : Worker-0: Downloading statistics for node recommendations. :  : NodeRecommendationManager :  :  : Successfully (re-)loaded all node recommendations available
+2026-12-21 14:37:55,357 : ERROR : main :  : KNIMEApplicationWorkbenchAdvisor :  :  : Uncaught exception in event loop
+java.lang.NullPointerException: Cannot invoke "com.knime.workbench.hubview.Browser.isBackEnabled()" because "this.m_browser" is null
+	at com.knime.workbench.hubview.HubView.finishLoading(HubView.java:497)
+	at com.knime.workbench.hubview.HubView$LoadingIconAnimator.lambda$0(HubView.java:575)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:5052)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4525)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:678)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:583)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.knime.product.rcp.KNIMEApplication.start(KNIMEApplication.java:212)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:627)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:575)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1431)
+	at org.eclipse.equinox.launcher.Main.main(Main.java:1403)
+2026-12-21 14:38:56,688 : INFO  : KNIME shutdown hooks - org.knime.core.util.FileUtil$$Lambda/0x00007ea03830e598 :  : FileUtil :  :  : Deleting 3 temporary files.
+2026-12-21 14:41:48,571 : INFO  : main :  : NodeLogger :  :  : #########################################################################################
+2026-12-21 14:41:48,572 : INFO  : main :  : NodeLogger :  :  : #                                                                                       #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : # Welcome to KNIME Analytics Platform v5.12.1.v202611121756 (Build November 11, 2026)   #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : # Based on Eclipse, http://www.eclipse.org                                              #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : #                                                                                       #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : #########################################################################################
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : #                                                                                       #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : # Copyright by KNIME AG, Zurich, Switzerland and others.                                #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : # Website: http://www.knime.com                                                         #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : # E-mail: contact@knime.com                                                             #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : #                                                                                       #
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : #########################################################################################
+2026-12-21 14:41:48,573 : INFO  : main :  : NodeLogger :  :  : # For more details see the KNIME log file:                                              #
+2026-12-21 14:41:48,574 : INFO  : main :  : NodeLogger :  :  : # /mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/knime.log
+2026-12-21 14:41:48,574 : INFO  : main :  : NodeLogger :  :  : #---------------------------------------------------------------------------------------#
+2026-12-21 14:41:48,590 : INFO  : main :  : NodeLogger :  :  : # logging date=lun. déc. 21 14:41:48 EAT 2026
+2026-12-21 14:41:48,590 : INFO  : main :  : NodeLogger :  :  : # java.version=21.0.9
+2026-12-21 14:41:48,590 : INFO  : main :  : NodeLogger :  :  : # java.vm.version=21.0.9+10-LTS
+2026-12-21 14:41:48,590 : INFO  : main :  : NodeLogger :  :  : # java.vendor=Eclipse Adoptium
+2026-12-21 14:41:48,591 : INFO  : main :  : NodeLogger :  :  : # os.name=Linux
+2026-12-21 14:41:48,591 : INFO  : main :  : NodeLogger :  :  : # os.arch=amd64
+2026-12-21 14:41:48,591 : INFO  : main :  : NodeLogger :  :  : # number of CPUs=12
+2026-12-21 14:41:48,591 : INFO  : main :  : NodeLogger :  :  : # assertions=off
+2026-12-21 14:41:48,593 : INFO  : main :  : NodeLogger :  :  : # host=taxtel-HP-EliteBook-1050-G1
+2026-12-21 14:41:48,594 : INFO  : main :  : NodeLogger :  :  : # username=taxtel
+2026-12-21 14:41:48,594 : INFO  : main :  : NodeLogger :  :  : # max mem=16384MB
+2026-12-21 14:41:48,595 : INFO  : main :  : NodeLogger :  :  : # application=org.knime.product.KNIME_APPLICATION
+2026-12-21 14:41:48,599 : INFO  : main :  : NodeLogger :  :  : # KNID=11-58560e3d1ccd95d4-01-ff437f95c290aa93
+2026-12-21 14:41:48,599 : INFO  : main :  : NodeLogger :  :  : #########################################################################################
+2026-12-21 14:41:48,155 : INFO  : main :  : RegisterBouncyCastleProvider :  :  : Added BouncyCastleProvider to Java Security providers
+2026-12-21 14:41:49,320 : INFO  : main :  : EarlyStartupCondaEnvironmentInstallation :  :  : Starting conda environment initialization during early startup
+2026-12-21 14:41:49,340 : INFO  : main :  : EarlyStartupCondaEnvironmentInstallation :  :  : Conda environment initialization completed successfully
+2026-12-21 14:41:50,969 : INFO  : main :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_database_drivers.txt' does not exist.
+2026-12-21 14:41:50,970 : INFO  : main :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_database_urls.txt' does not exist.
+2026-12-21 14:41:51,767 : INFO  : main :  : BrowserInitializer :  :  : Xulrunner disabled. Please visit https://www.knime.com/faq#q6 for details.
+2026-12-21 14:41:52,681 : INFO  : Node Repository Initializer :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_string2date-formats.txt' does not exist.
+2026-12-21 14:41:52,698 : INFO  : Node Repository Initializer :  : MovingAggregationNodeFactory :  :  : Modern dialog for Moving Aggregator node can be enabled via system property "org.knime.base.node.preproc.groupby.dialog". Note: This property will be removed in a future version.
+
+2026-12-21 14:41:53,056 : INFO  : main :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_org.knime.kerberos.name.txt' does not exist.
+2026-12-21 14:41:53,981 : INFO  : Worker-0: Workflow Coach loader :  : ColumnAggregatorNodeFactory :  :  : Modern dialog for Column Aggregator node can be enabled via system property "org.knime.base.node.preproc.groupby.dialog". Note: This property will be removed in a future version.
+
+2026-12-21 14:41:54,092 : INFO  : main :  : KNIMECorePlugin :  :  : Setting console view log level to WARN
+2026-12-21 14:41:54,942 : INFO  : Worker-0: Workflow Coach loader :  : GroupByNodeFactory :  :  : Modern dialog for GroupBy node can be enabled via system property "org.knime.base.node.preproc.groupby.dialog". Note: This property will be removed in a future version.
+
+2026-12-21 14:41:54,979 : INFO  : Worker-0: Workflow Coach loader :  : Pivot2NodeFactory :  :  : Modern dialog for Pivot node can be enabled via system property "org.knime.base.node.preproc.groupby.dialog". Note: This property will be removed in a future version.
+
+2026-12-21 14:41:55,090 : INFO  : Node Repository Initializer :  : DatabaseDriverLoader :  :  : Could not load 'libJdbcOdbc.so' library which is known to be a problem under Linux when using the 'sun.jdbc.odbc.JdbcOdbcDriver'; that is, the driver is not loaded.
+2026-12-21 14:41:55,343 : INFO  : Node Repository Initializer :  : StringHistory :  :  : History file '/mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/.metadata/knime/history_createFileNameHistoryKey.txt' does not exist.
+2026-12-21 14:41:57,378 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=vertica, name=Vertica, description=Vertica Analytics Platform)
+2026-12-21 14:41:57,416 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=vertica, name=Vertica, description=Vertica Analytics Platform)
+2026-12-21 14:41:57,427 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=vertica, name=Vertica, description=Vertica Analytics Platform)
+2026-12-21 14:41:57,450 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=oracle, name=Oracle, description=null)
+2026-12-21 14:41:57,451 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=oracle, name=Oracle, description=null)
+2026-12-21 14:41:57,454 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=oracle, name=Oracle, description=null)
+2026-12-21 14:41:57,472 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=mssqlserver, name=Microsoft SQL Server, description=null)
+2026-12-21 14:41:57,473 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=mssqlserver, name=Microsoft SQL Server, description=null)
+2026-12-21 14:41:57,485 : INFO  : Node Repository Initializer :  : DBDriverRegistry :  :  : Could not find any driver for DBType: DBType(id=mssqlserver, name=Microsoft SQL Server, description=null)
+2026-12-21 14:41:58,625 : INFO  : Worker-0: Workflow Coach loader :  : ProcessWatchdog :  :  : KNIME Process Watchdog memory limit not configured
+2026-12-21 14:41:58,626 : INFO  : Worker-0: Workflow Coach loader :  : ProcessWatchdog :  :  : External process memory watchdog is disabled, because the memory limit is set to -1
+2026-12-21 14:41:59,148 : INFO  : Worker-0: Workflow Coach loader :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.core.ui.workflowcoach.data.PrefsTripleProvider>
+2026-12-21 14:41:59,148 : INFO  : Worker-0: Workflow Coach loader :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.workbench.workflowcoach.data.CommunityTripleProvider>
+2026-12-21 14:41:59,479 : INFO  : Worker-0: Workflow Coach loader :  : NodeRecommendationManager :  :  : Loading node recommendations from <org.knime.workbench.workflowcoach.local.data.WorkspaceTripleProvider>
+2026-12-21 14:41:59,480 : INFO  : Worker-0: Workflow Coach loader :  : NodeRecommendationManager :  :  : Successfully (re-)loaded all node recommendations available
+2026-12-21 14:44:09,388 : INFO  : ModalContext :  : LoadWorkflowRunnable :  :  : New workflow created.
+2026-12-21 14:44:24,617 : WARN  : main :  : FontStore :  :  : Using the system default font for annotations: Font {130395553855888}
+2026-12-21 14:45:34,744 : WARN  : Thread-210 :  : CEFNodeView :  :  : An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. (source: https://org.knime.core.ui.dialog/uiext-dialog/3_1/index.html; line: 0)
+2026-12-21 14:45:52,060 : INFO  : python-execution :  : PythonScriptingSession : Python Script : 3:1 : PythonScriptingSession created gateway (hash=370b86a0) on thread 'python-execution'
+2026-12-21 14:46:10,311 : INFO  : KNIME-Worker-5-Python Script 3:1 :  : PythonScriptingSession : Python Script : 3:1 : PythonScriptingSession created gateway (hash=71175d40) on thread 'KNIME-Worker-5-Python Script 3:1'
+2026-12-21 14:46:10,660 : INFO  : python-js-scripting-0 :  : ColumnarPreferenceUtils : Python Script : 3:1 : Column Data Cache size is 5576 MB.
+2026-12-21 14:46:10,694 : INFO  : KNIME-Worker-5-Python Script 3:1 :  : LocalNodeExecutionJob : Python Script : 3:1 : Python Script 3:1 End execute (0 secs)
+2026-12-21 14:46:40,044 : WARN  : main :  : Node : Table Reader : 3:3 : Please specify a file
+2026-12-21 14:48:51,700 : WARN  : Thread-901 :  : CEFNodeView :  :  : An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. (source: https://org.knime.core.ui.dialog/uiext-dialog/3_2/index.html; line: 0)
+2026-12-21 14:49:18,979 : INFO  : KNIME-Worker-7-Python Script 3:2 :  : PythonScriptingSession : Python Script : 3:2 : PythonScriptingSession created gateway (hash=48c7ec35) on thread 'KNIME-Worker-7-Python Script 3:2'
+2026-12-21 14:49:19,284 : INFO  : KNIME-Worker-7-Python Script 3:2 :  : LocalNodeExecutionJob : Python Script : 3:2 : Python Script 3:2 End execute (0 secs)
+2026-12-21 14:52:18,921 : WARN  : Thread-1509 :  : CEFNodeView :  :  : An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. (source: https://org.knime.core.ui.dialog/uiext-dialog/3_2/index.html; line: 0)
+2026-12-21 14:52:29,298 : ERROR : Thread-1982 :  : CEFNodeView :  :  : Uncaught Error: Request timedout: {"method":"callKnimeUiApi","params":["PortService.getPortView",{"nodeId":"root:1","portIdx":1,"viewIdx":1}]} (source: https://org.knime.core.ui.dialog/uiext-dialog/3_2/assets/index-BQ-Q_uAw.js; line: 764)
+2026-12-21 14:52:40,299 : INFO  : python-execution :  : PythonScriptingSession : Python Script : 3:2 : PythonScriptingSession created gateway (hash=a5cb2e8) on thread 'python-execution'
+2026-12-21 14:52:40,602 : INFO  : python-output-redirector-8 :  : PythonScriptingSession : Python Script : 3:2 : EDA_REPORT: {'n_rows': 2000, 'n_cols': 6, 'missing_cells': 0, 'duplicate_customers': 0, 'churn_rate': 0.3665}
+2026-12-21 14:52:44,583 : INFO  : KNIME-Worker-9-Python Script 3:2 :  : PythonScriptingSession : Python Script : 3:2 : PythonScriptingSession created gateway (hash=5c8b264a) on thread 'KNIME-Worker-9-Python Script 3:2'
+2026-12-21 14:52:44,886 : INFO  : python-output-redirector-9 :  : PythonScriptingSession : Python Script : 3:2 : EDA_REPORT: {'n_rows': 2000, 'n_cols': 6, 'missing_cells': 0, 'duplicate_customers': 0, 'churn_rate': 0.3665}
+2026-12-21 14:52:44,916 : INFO  : KNIME-Worker-9-Python Script 3:2 :  : LocalNodeExecutionJob : Python Script : 3:2 : Python Script 3:2 End execute (0 secs)
+2026-12-21 14:53:58,319 : WARN  : Thread-2261 :  : CEFNodeView :  :  : An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. (source: https://org.knime.core.ui.dialog/uiext-dialog/3_2/index.html; line: 0)
+2026-12-21 14:54:05,283 : INFO  : KNIME-Worker-11-Python Script 3:2 :  : PythonScriptingSession : Python Script : 3:2 : PythonScriptingSession created gateway (hash=7e75b79a) on thread 'KNIME-Worker-11-Python Script 3:2'
+2026-12-21 14:54:05,623 : WARN  : KNIME-Worker-11-Python Script 3:2 :  : PythonScriptNodeModel : Python Script : 3:2 : Traceback (most recent call last):
+  File "<string>", line 53, in <module>
+  File "/opt/knime/plugins/org.knime.python3.scripting.nodes_5.12.1.v202611091058/src/main/python/knime/scripting/_io_containers.py", line 120, in __setitem__
+    raise KeyError(
+        f"Invalid port index {idx}, only {len(self._data)} {self._name_for_len} {self._str_is_or_are} available"
+    )
+2026-12-21 14:54:05,642 : ERROR : KNIME-Worker-11-Python Script 3:2 :  : Node : Python Script : 3:2 : Execute failed: KeyError: 'Invalid port index 1, only 1 output_table is available'
+org.knime.core.node.KNIMEException: Execute failed: KeyError: 'Invalid port index 1, only 1 output_table is available'
+	at org.knime.python3.scripting.nodes2.PythonScriptNodeModel.checkExecutionAnswer(PythonScriptNodeModel.java:292)
+	at org.knime.python3.scripting.nodes2.PythonScriptNodeModel.runUserScript(PythonScriptNodeModel.java:280)
+	at org.knime.python3.scripting.nodes2.PythonScriptNodeModel.execute(PythonScriptNodeModel.java:214)
+	at org.knime.core.node.NodeModel.executeModel(NodeModel.java:605)
+	at org.knime.core.node.Node.invokeFullyNodeModelExecute(Node.java:1341)
+	at org.knime.core.node.Node.execute(Node.java:1039)
+	at org.knime.core.node.workflow.NativeNodeContainer.performExecuteNode(NativeNodeContainer.java:618)
+	at org.knime.core.node.exec.LocalNodeExecutionJob.mainExecute(LocalNodeExecutionJob.java:98)
+	at org.knime.core.node.workflow.NodeExecutionJob.internalRun(NodeExecutionJob.java:202)
+	at org.knime.core.node.workflow.NodeExecutionJob.run(NodeExecutionJob.java:121)
+	at org.knime.core.util.ThreadUtils$RunnableWithContextImpl.runWithContext(ThreadUtils.java:369)
+	at org.knime.core.util.ThreadUtils$RunnableWithContext.run(ThreadUtils.java:223)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+	at org.knime.core.util.ThreadPool$MyFuture.run(ThreadPool.java:143)
+	at org.knime.core.util.ThreadPool$Worker.run(ThreadPool.java:277)
+2026-12-21 14:55:16,881 : INFO  : KNIME-Worker-13-Python Script 3:2 :  : PythonScriptingSession : Python Script : 3:2 : PythonScriptingSession created gateway (hash=160eca18) on thread 'KNIME-Worker-13-Python Script 3:2'
+2026-12-21 14:55:17,204 : INFO  : KNIME-Worker-13-Python Script 3:2 :  : LocalNodeExecutionJob : Python Script : 3:2 : Python Script 3:2 End execute (0 secs)
+2026-12-21 14:55:34,992 : WARN  : main :  : Node : CSV Reader : 3:3 : Please specify a file
+2026-12-21 14:55:43,125 : WARN  : main :  : Node : CSV Writer : 3:3 : Please specify a file
+2026-12-21 14:58:29,446 : INFO  : KNIME-Worker-16-Table View 3:3 :  : LocalNodeExecutionJob : Table View : 3:3 : Table View 3:3 End execute (0 secs)
+2026-12-21 14:58:58,150 : INFO  : KNIME-Worker-17-Table View 3:4 :  : LocalNodeExecutionJob : Table View : 3:4 : Table View 3:4 End execute (0 secs)
+2026-12-21 14:59:45,243 : WARN  : Thread-5948 :  : CEFNodeView :  :  : An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. (source: https://org.knime.core.ui.dialog/uiext-dialog/3_2/index.html; line: 0)
+2026-12-21 14:59:55,626 : ERROR : Thread-6387 :  : CEFNodeView :  :  : Uncaught Error: Request timedout: {"method":"callKnimeUiApi","params":["PortService.getPortView",{"nodeId":"root:1","portIdx":1,"viewIdx":1}]} (source: https://org.knime.core.ui.dialog/uiext-dialog/3_2/assets/index-BQ-Q_uAw.js; line: 764)
+2026-12-21 15:02:44,267 : WARN  : main :  : Node : GroupBy : 3:5 : No grouping column included. Aggregate complete table.
+2026-12-21 15:02:44,267 : WARN  : main :  : Node : GroupBy : 3:5 : No aggregation column defined
+2026-12-21 15:02:44,328 : WARN  : main :  : Node : GroupBy : 3:5 : Please select at least one group or aggregation column
+2026-12-21 15:03:34,287 : WARN  : main :  : Node : GroupBy : 3:5 : No grouping column included. Aggregate complete table.
+2026-12-21 15:03:36,281 : WARN  : main :  : Node : GroupBy : 3:5 : No grouping column included. Aggregate complete table.
+2026-12-21 15:03:38,870 : INFO  : KNIME-Worker-19-GroupBy 3:5 :  : LocalNodeExecutionJob : GroupBy : 3:5 : GroupBy 3:5 End execute (0 secs)
+2026-12-21 15:03:56,349 : WARN  : main :  : Node : GroupBy : 3:5 : No aggregation column defined
+2026-12-21 15:03:57,440 : WARN  : main :  : Node : GroupBy : 3:5 : No aggregation column defined
+2026-12-21 15:04:00,694 : INFO  : KNIME-Worker-20-GroupBy 3:5 :  : LocalNodeExecutionJob : GroupBy : 3:5 : GroupBy 3:5 End execute (0 secs)
+2026-12-21 15:04:52,072 : INFO  : KNIME-Worker-21-GroupBy 3:5 :  : LocalNodeExecutionJob : GroupBy : 3:5 : GroupBy 3:5 End execute (0 secs)
+2026-12-21 15:05:20,365 : WARN  : main :  : Node : Math Formula : 3:6 : No configuration available
+2026-12-21 15:06:56,141 : WARN  : main :  : WrappedNodeDialog : Math Formula : 3:6 : failed to apply settings: Unknown flow variable "$Count(cus"
+org.knime.core.node.InvalidSettingsException: Unknown flow variable "$Count(cus"
+	at org.knime.ext.jep.ExpressionParser.parseFlowVariable(ExpressionParser.java:284)
+	at org.knime.ext.jep.ExpressionParser.dollarFound(ExpressionParser.java:261)
+	at org.knime.ext.jep.ExpressionParser.parse(ExpressionParser.java:171)
+	at org.knime.ext.jep.ExpressionParser.<init>(ExpressionParser.java:146)
+	at org.knime.ext.jep.JEPNodeDialogPane.saveSettingsTo(JEPNodeDialogPane.java:354)
+	at org.knime.core.node.NodeDialogPane.internalSaveSettingsTo(NodeDialogPane.java:553)
+	at org.knime.core.node.NodeDialogPane$4.run(NodeDialogPane.java:792)
+	at org.knime.core.node.util.ViewUtils$3.run(ViewUtils.java:353)
+	at org.knime.core.node.util.ViewUtils$2.run(ViewUtils.java:155)
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.desktop/java.awt.EventQueue$4.run(Unknown Source)
+	at java.desktop/java.awt.EventQueue$4.run(Unknown Source)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.run(Unknown Source)
+2026-12-21 15:07:06,882 : WARN  : main :  : WrappedNodeDialog : Math Formula : 3:6 : failed to apply settings: Unknown flow variable "$Count(cus"
+org.knime.core.node.InvalidSettingsException: Unknown flow variable "$Count(cus"
+	at org.knime.ext.jep.ExpressionParser.parseFlowVariable(ExpressionParser.java:284)
+	at org.knime.ext.jep.ExpressionParser.dollarFound(ExpressionParser.java:261)
+	at org.knime.ext.jep.ExpressionParser.parse(ExpressionParser.java:171)
+	at org.knime.ext.jep.ExpressionParser.<init>(ExpressionParser.java:146)
+	at org.knime.ext.jep.JEPNodeDialogPane.saveSettingsTo(JEPNodeDialogPane.java:354)
+	at org.knime.core.node.NodeDialogPane.internalSaveSettingsTo(NodeDialogPane.java:553)
+	at org.knime.core.node.NodeDialogPane$4.run(NodeDialogPane.java:792)
+	at org.knime.core.node.util.ViewUtils$3.run(ViewUtils.java:353)
+	at org.knime.core.node.util.ViewUtils$2.run(ViewUtils.java:155)
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.desktop/java.awt.EventQueue$4.run(Unknown Source)
+	at java.desktop/java.awt.EventQueue$4.run(Unknown Source)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.run(Unknown Source)
+2026-12-21 15:07:20,538 : WARN  : main :  : WrappedNodeDialog : Math Formula : 3:6 : failed to apply settings: Unknown flow variable "$count(cus"
+org.knime.core.node.InvalidSettingsException: Unknown flow variable "$count(cus"
+	at org.knime.ext.jep.ExpressionParser.parseFlowVariable(ExpressionParser.java:284)
+	at org.knime.ext.jep.ExpressionParser.dollarFound(ExpressionParser.java:261)
+	at org.knime.ext.jep.ExpressionParser.parse(ExpressionParser.java:171)
+	at org.knime.ext.jep.ExpressionParser.<init>(ExpressionParser.java:146)
+	at org.knime.ext.jep.JEPNodeDialogPane.saveSettingsTo(JEPNodeDialogPane.java:354)
+	at org.knime.core.node.NodeDialogPane.internalSaveSettingsTo(NodeDialogPane.java:553)
+	at org.knime.core.node.NodeDialogPane$4.run(NodeDialogPane.java:792)
+	at org.knime.core.node.util.ViewUtils$3.run(ViewUtils.java:353)
+	at org.knime.core.node.util.ViewUtils$2.run(ViewUtils.java:155)
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.desktop/java.awt.EventQueue$4.run(Unknown Source)
+	at java.desktop/java.awt.EventQueue$4.run(Unknown Source)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.run(Unknown Source)
+2026-12-21 15:08:20,101 : WARN  : main :  : WrappedNodeDialog : Math Formula : 3:6 : failed to apply settings: Unknown flow variable "$count(cus"
+org.knime.core.node.InvalidSettingsException: Unknown flow variable "$count(cus"
+	at org.knime.ext.jep.ExpressionParser.parseFlowVariable(ExpressionParser.java:284)
+	at org.knime.ext.jep.ExpressionParser.dollarFound(ExpressionParser.java:261)
+	at org.knime.ext.jep.ExpressionParser.parse(ExpressionParser.java:171)
+	at org.knime.ext.jep.ExpressionParser.<init>(ExpressionParser.java:146)
+	at org.knime.ext.jep.JEPNodeDialogPane.saveSettingsTo(JEPNodeDialogPane.java:354)
+	at org.knime.core.node.NodeDialogPane.internalSaveSettingsTo(NodeDialogPane.java:553)
+	at org.knime.core.node.NodeDialogPane$4.run(NodeDialogPane.java:792)
+	at org.knime.core.node.util.ViewUtils$3.run(ViewUtils.java:353)
+	at org.knime.core.node.util.ViewUtils$2.run(ViewUtils.java:155)
+	at java.desktop/java.awt.event.InvocationEvent.dispatch(Unknown Source)
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(Unknown Source)
+	at java.desktop/java.awt.EventQueue$4.run(Unknown Source)
+	at java.desktop/java.awt.EventQueue$4.run(Unknown Source)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(Unknown Source)
+	at java.desktop/java.awt.EventQueue.dispatchEvent(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(Unknown Source)
+	at java.desktop/java.awt.EventDispatchThread.run(Unknown Source)
+2026-12-21 15:09:04,950 : WARN  : main :  : Node : Column Aggregator : 3:7 : No aggregation method specified. At least one aggregation method is required to perform an aggregation.
+2026-12-21 15:09:23,593 : WARN  : main :  : WrappedNodeDialog : Column Aggregator : 3:7 : failed to apply settings: No aggregation method specified. At least one aggregation method is required to perform an aggregation.
+org.knime.core.node.InvalidSettingsException: No aggregation method specified. At least one aggregation method is required to perform an aggregation.
+	at org.knime.core.node.util.CheckUtils.checkSetting(CheckUtils.java:274)
+	at org.knime.core.node.util.CheckUtils.checkSetting(CheckUtils.java:224)
+	at org.knime.base.node.preproc.columnaggregator.ColumnAggregatorNodeModel.validateSettings(ColumnAggregatorNodeModel.java:313)
+	at org.knime.core.node.Node.validateSettings(Node.java:716)
+	at org.knime.core.node.Node.validateModelSettings(Node.java:688)
+	at org.knime.core.node.workflow.NativeNodeContainer.performValidateSettings(NativeNodeContainer.java:1236)
+	at org.knime.core.node.workflow.SingleNodeContainer.validateSettings(SingleNodeContainer.java:1173)
+	at org.knime.core.node.workflow.WorkflowManager.loadNodeSettings(WorkflowManager.java:2396)
+	at org.knime.core.node.workflow.NodeContainer.applySettingsFromDialog(NodeContainer.java:1142)
+	at org.knime.core.ui.wrapper.NodeContainerWrapper.applySettingsFromDialog(NodeContainerWrapper.java:264)
+	at org.knime.workbench.ui.wrapper.WrappedNodeDialog.callApplySettingsFromDialog(WrappedNodeDialog.java:677)
+	at org.knime.workbench.ui.wrapper.WrappedNodeDialog.doApply(WrappedNodeDialog.java:649)
+	at org.knime.workbench.ui.wrapper.WrappedNodeDialog$6.widgetSelected(WrappedNodeDialog.java:515)
+	at org.eclipse.swt.widgets.TypedListener.handleEvent(TypedListener.java:286)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5862)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1656)
+	at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:5077)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4522)
+	at org.eclipse.jface.window.Window.runEventLoop(Window.java:823)
+	at org.eclipse.jface.window.Window.open(Window.java:799)
+	at org.knime.workbench.ui.wrapper.WrappedNodeDialog.open(WrappedNodeDialog.java:198)
+	at org.knime.workbench.editor2.editparts.NodeContainerEditPart.openDialog(NodeContainerEditPart.java:970)
+	at org.knime.workbench.editor2.editparts.NodeContainerEditPart.openNodeDialog(NodeContainerEditPart.java:872)
+	at org.knime.workbench.editor2.editparts.NodeContainerEditPart.openNodeDialog(NodeContainerEditPart.java:853)
+	at org.knime.workbench.editor2.actions.OpenDialogAction.runOnNodes(OpenDialogAction.java:187)
+	at org.knime.workbench.editor2.actions.AbstractNodeAction.runInSWT(AbstractNodeAction.java:166)
+	at org.eclipse.swt.widgets.Synchronizer.syncExec(Synchronizer.java:183)
+	at org.eclipse.ui.internal.UISynchronizer.syncExec(UISynchronizer.java:133)
+	at org.eclipse.swt.widgets.Display.syncExec(Display.java:5967)
+	at org.knime.workbench.editor2.actions.AbstractNodeAction.run(AbstractNodeAction.java:156)
+	at org.eclipse.jface.action.Action.runWithEvent(Action.java:474)
+	at org.eclipse.jface.action.ActionContributionItem.handleWidgetSelection(ActionContributionItem.java:581)
+	at org.eclipse.jface.action.ActionContributionItem.lambda$4(ActionContributionItem.java:415)
+	at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:91)
+	at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5862)
+	at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1656)
+	at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:5077)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4522)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:678)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:583)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.knime.product.rcp.KNIMEApplication.start(KNIMEApplication.java:212)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:627)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:575)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1431)
+	at org.eclipse.equinox.launcher.Main.main(Main.java:1403)
+2026-12-21 15:09:49,178 : INFO  : KNIME-Worker-22-Column Aggregator 3:7 :  : LocalNodeExecutionJob : Column Aggregator : 3:7 : Column Aggregator 3:7 End execute (0 secs)
+2026-12-21 15:10:37,548 : INFO  : KNIME-Worker-23-Column Aggregator 3:7 :  : LocalNodeExecutionJob : Column Aggregator : 3:7 : Column Aggregator 3:7 End execute (0 secs)
+2026-12-21 15:11:37,532 : WARN  : ModalContext :  : AbstractColumnarContainerTable : Python Script : 3:1 : Creation of hard links not supported, will copy files instead (and suppress further warnings)
+java.nio.file.FileSystemException: /mnt/3A5C54FF5C54B6FB/Data-Science/Parcours/Use_cases/Knime-churn-prediction/knime/Knime_churn_prediction_pipeline/Python Script (#1)/port_1/data.zip -> /tmp/knime_Knime_churn_pre_18828/knime_container_20261221_12731244009020826105.knable: Lien physique inter-périphérique invalide
+	at java.base/sun.nio.fs.UnixException.translateToIOException(Unknown Source)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(Unknown Source)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.createLink(Unknown Source)
+	at java.base/java.nio.file.Files.createLink(Unknown Source)
+	at org.knime.core.data.columnar.table.AbstractColumnarContainerTable.hardLinkOrCopy(AbstractColumnarContainerTable.java:317)
+	at org.knime.core.data.columnar.table.AbstractColumnarContainerTable.saveToFileOverwrite(AbstractColumnarContainerTable.java:174)
+	at org.knime.core.data.columnar.table.UnsavedColumnarContainerTable.saveToFileOverwrite(UnsavedColumnarContainerTable.java:100)
+	at org.knime.core.node.ExtensionTable.saveToFile(ExtensionTable.java:261)
+	at org.knime.core.node.BufferedDataTable.save(BufferedDataTable.java:685)
+	at org.knime.core.node.FileNodePersistor.saveBufferedDataTable(FileNodePersistor.java:1439)
+	at org.knime.core.node.FileNodePersistor.savePort(FileNodePersistor.java:1344)
+	at org.knime.core.node.FileNodePersistor.savePorts(FileNodePersistor.java:1248)
+	at org.knime.core.node.FileNodePersistor.save(FileNodePersistor.java:1202)
+	at org.knime.core.node.workflow.FileNativeNodeContainerPersistor.save(FileNativeNodeContainerPersistor.java:548)
+	at org.knime.core.node.workflow.FileSingleNodeContainerPersistor.save(FileSingleNodeContainerPersistor.java:641)
+	at org.knime.core.node.workflow.FileWorkflowPersistor.saveNodeContainer(FileWorkflowPersistor.java:2343)
+	at org.knime.core.node.workflow.FileWorkflowPersistor.saveContent(FileWorkflowPersistor.java:2091)
+	at org.knime.core.node.workflow.FileWorkflowPersistor.save(FileWorkflowPersistor.java:1982)
+	at org.knime.core.node.workflow.WorkflowManager.save(WorkflowManager.java:9819)
+	at org.knime.workbench.editor2.InplaceSaveRunnable.save(InplaceSaveRunnable.java:92)
+	at org.knime.workbench.editor2.AbstractSaveRunnable.run(AbstractSaveRunnable.java:103)
+	at org.eclipse.jface.operation.ModalContext$ModalContextThread.run(ModalContext.java:123)
+2026-12-21 19:33:53,794 : INFO  : KNIME shutdown hooks - org.knime.core.util.FileUtil$$Lambda/0x00007697903db518 :  : FileUtil :  :  : Deleting 8 temporary files.

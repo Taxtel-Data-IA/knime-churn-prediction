@@ -1,14 +1,14 @@
 # Prédiction du Churn Client — Workflow Hybride KNIME 5.12 & Python
 
-🎯 **Objectif :** Classification binaire supervisée (Churn).
-
-![Auteur](https://img.shields.io/badge/Auteur-%40TON_PSEUDO-0A66C2?style=flat-square&logo=github)
+![Auteur](https://img.shields.io/badge/Auteur-%40Taxtel-0A66C2?style=flat-square&logo=github)
 ![Date](https://img.shields.io/badge/Cr%C3%A9ation-D%C3%A9cembre%202026-2ea44f?style=flat-square)
 ![KNIME](https://img.shields.io/badge/KNIME-5.12-FBC02D?style=flat-square&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-ML%20Pipeline-3776AB?style=flat-square&logo=python)
 
 > [!NOTE]
 > **Contexte du projet** — Pipeline hybride démonstratif sur données commerciales synthétiques (`2 000` clients), combinant nœuds natifs KNIME et scripts Python (`GridSearchCV`).
+
+🎯 **Objectif :** Classification binaire supervisée (Churn).
 
 ## Architecture du pipeline
 
